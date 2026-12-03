@@ -1,3 +1,3 @@
-## Hello wolrd! olá mundo! olá Git!
+## Titulo do terceiro Dev
 
-- eu gosto muito de mandioquinha frita
+- 3 + 3 + 3 = 9
