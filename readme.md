@@ -1,3 +1,3 @@
-## Bem vindo ao Git!
+## Hello wolrd! olá mundo! olá Git!
 
-- edição do dev "eu" 
+- eu gosto muito de mandioquinha frita
